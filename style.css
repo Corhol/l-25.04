@@ -1,0 +1,50 @@
+.closed {
+  display: none;
+}
+.closeb {
+}
+
+.overlay {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(251, 255, 135, 0.699);
+  top: 0;
+  left: 0;
+}
+.modl {
+  border-radius: 10%;
+  box-shadow: 5px 5px 20px black;
+  position: relative;
+  width: 600px;
+  height: 400px;
+  background-color: grey;
+  transform: translateX(-50%) translateY(-50%) scale(1);
+  transition-duration: 500ms;
+  top: 50%;
+  left: 50%;
+}
+.modl h1 {
+  color: yellow;
+  margin-left: auto;
+  margin-right: auto;
+}
+.modl button {
+  left: 100px;
+  top: 100px;
+}
+
+.modlclosed {
+  transform: translateX(-50%) translateY(-50%) scale(0);
+}
+.texx {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+.texx input {
+  width: 400px;
+  height: 50px;
+  outline: none;
+}
